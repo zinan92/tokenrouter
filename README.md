@@ -1,3 +1,14 @@
+# TokenRouter (archived)
+
+> **This repository is read-only historical context.** The active successor is
+> [Token Counter](https://github.com/zinan92/token-counter), which records
+> per-Codex-thread token usage and deterministic product attribution locally.
+> TokenRouter's history and source are also preserved inside that repository at
+> `legacy/tokenrouter`.
+
+> Do not start new model-routing work, scheduled refresh jobs, or feature work
+> here. This repository is retained only for auditability and recovery.
+
 # tokenrouter ledger
 
 本地、可复算的 Claude Code 与 Codex 使用账本。只读取 `~/.claude/projects/`、
